@@ -7,17 +7,15 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='none' stroke='%23B88E44' stroke-width='5'/%3E%3Cpath d='M25 65 L50 38 L75 65 Z' fill='%238E2430'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-beige: #F3EDE2;
       --gold: #B88E44;
       --gold-deep: #8C6523;
-      --gold-hover: #9C7532;
       --crimson: #8E2430;
-      --crimson-soft: rgba(142, 36, 48, 0.75);
       --text-dark: #383531;
-      --text-gray: #757069;
+      --text-gray: #6B665F;
       --whatsapp: #2E5A4C;
       --whatsapp-hover: #23473C;
       --radius: 16px;
@@ -51,7 +49,7 @@
       pointer-events: none;
     }
 
-    /* Zócalo superior BLANCO sólido y simétrico */
+    /* Zócalo superior BLANCO limpio y tipográfico */
     .top-bar {
       width: 100%;
       padding: 20px 24px;
@@ -61,28 +59,9 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 16px;
       position: relative;
       z-index: 2;
       margin-bottom: 44px;
-    }
-
-    .top-bar-line {
-      width: 36px;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(184, 142, 68, 0.55));
-    }
-
-    .top-bar-line.right {
-      background: linear-gradient(90deg, rgba(184, 142, 68, 0.55), transparent);
-    }
-
-    .top-bar-dot {
-      width: 4px;
-      height: 4px;
-      background-color: var(--crimson);
-      transform: rotate(45deg);
-      opacity: 0.85;
     }
 
     .brand-logo {
@@ -109,12 +88,12 @@
     /* Cuadro de respuestas TRANSPARENTE con detalles editoriales */
     .main-card {
       position: relative;
-      background: rgba(255, 255, 255, 0.44);
-      backdrop-filter: blur(5px);
-      -webkit-backdrop-filter: blur(5px);
-      padding: 44px 42px;
+      background: rgba(255, 255, 255, 0.48);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      padding: 46px 42px;
       border-radius: var(--radius);
-      border: 1px solid rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.88);
       box-shadow: 0 20px 50px rgba(56, 53, 49, 0.06);
       transition: all 0.4s ease;
     }
@@ -146,31 +125,28 @@
 
     .form-header {
       text-align: center;
-      margin-bottom: 32px;
-    }
-
-    .emblem-logo {
-      width: 185px;
-      height: auto;
-      margin: 0 auto 8px;
-      display: block;
-      filter: drop-shadow(0 3px 6px rgba(74, 51, 14, 0.22));
+      margin-bottom: 34px;
     }
 
     .subtitle {
       font-family: 'Cormorant Garamond', serif;
       color: var(--text-dark);
-      font-size: 1.55rem;
+      font-size: 1.85rem;
       font-weight: 500;
-      letter-spacing: 1px;
+      letter-spacing: 0.6px;
+      line-height: 1.2;
     }
 
     .sub-caption {
-      font-size: 0.82rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.08rem;
       color: var(--text-gray);
-      font-weight: 300;
-      letter-spacing: 0.6px;
-      margin-top: 4px;
+      font-weight: 400;
+      letter-spacing: 0.2px;
+      line-height: 1.45;
+      max-width: 420px;
+      margin: 8px auto 0;
     }
 
     .divider-ornament {
@@ -178,13 +154,13 @@
       align-items: center;
       justify-content: center;
       gap: 10px;
-      margin-top: 14px;
+      margin-top: 16px;
     }
 
     .divider-line {
-      width: 42px;
+      width: 44px;
       height: 1px;
-      background-color: rgba(184, 142, 68, 0.5);
+      background-color: rgba(184, 142, 68, 0.45);
     }
 
     .divider-diamond {
@@ -230,7 +206,7 @@
       font-size: 0.94rem;
       font-weight: 300;
       color: var(--text-dark);
-      background-color: rgba(255, 255, 255, 0.62);
+      background-color: rgba(255, 255, 255, 0.65);
       outline: none;
       transition: all 0.25s ease;
     }
@@ -240,7 +216,7 @@
     }
 
     input:focus, textarea:focus {
-      background-color: rgba(255, 255, 255, 0.95);
+      background-color: rgba(255, 255, 255, 0.96);
       border-color: var(--gold);
       box-shadow: 0 0 0 3px rgba(142, 36, 48, 0.08);
     }
@@ -256,7 +232,7 @@
       margin-top: 8px;
       background: linear-gradient(135deg, #C2994E 0%, #A67E36 100%);
       color: #FFFFFF;
-      border: 1px solid rgba(142, 36, 48, 0.22);
+      border: 1px solid rgba(142, 36, 48, 0.2);
       padding: 15px 24px;
       border-radius: 50px;
       font-family: 'Montserrat', sans-serif;
@@ -266,14 +242,14 @@
       text-transform: uppercase;
       cursor: pointer;
       transition: all 0.3s ease;
-      box-shadow: 0 6px 18px rgba(166, 126, 54, 0.25);
+      box-shadow: 0 6px 18px rgba(166, 126, 54, 0.24);
     }
 
     .btn-submit:hover {
       background: linear-gradient(135deg, #9C2B38 0%, #7A1E29 100%);
       border-color: #7A1E29;
       transform: translateY(-1px);
-      box-shadow: 0 8px 22px rgba(142, 36, 48, 0.28);
+      box-shadow: 0 8px 22px rgba(142, 36, 48, 0.26);
     }
 
     .btn-submit:disabled {
@@ -336,16 +312,34 @@
       fill: currentColor;
     }
 
+    /* Footer con el escudo como sello discreto de cierre */
     footer {
-      margin: 36px 0 28px;
+      margin: 34px 0 30px;
       text-align: center;
       font-family: 'Montserrat', sans-serif;
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       color: var(--text-gray);
       font-weight: 300;
       letter-spacing: 2.5px;
       position: relative;
       z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    footer .emblem-logo {
+      width: 82px;
+      height: auto;
+      display: block;
+      opacity: 0.65;
+      filter: saturate(0.85) drop-shadow(0 1px 3px rgba(94, 63, 16, 0.1));
+      transition: opacity 0.35s ease;
+    }
+
+    footer .emblem-logo:hover {
+      opacity: 0.92;
     }
 
     footer span {
@@ -357,10 +351,6 @@
       .top-bar {
         padding: 16px;
         margin-bottom: 28px;
-        gap: 10px;
-      }
-      .top-bar-line {
-        width: 18px;
       }
       .brand-logo {
         font-size: 0.82rem;
@@ -368,6 +358,12 @@
       }
       .main-card {
         padding: 36px 22px;
+      }
+      .subtitle {
+        font-size: 1.65rem;
+      }
+      .sub-caption {
+        font-size: 1rem;
       }
       .form-row {
         grid-template-columns: 1fr;
@@ -381,11 +377,7 @@
   <canvas id="alquimia-canvas"></canvas>
 
   <header class="top-bar">
-    <span class="top-bar-line"></span>
-    <span class="top-bar-dot"></span>
     <span class="brand-logo">Alquimia Mística</span>
-    <span class="top-bar-dot"></span>
-    <span class="top-bar-line right"></span>
   </header>
 
   <div class="container">
@@ -397,9 +389,8 @@
 
       <div id="form-container">
         <div class="form-header">
-          <div id="logo-slot-form"></div>
-          <p class="subtitle">Déjanos tus datos</p>
-          <p class="sub-caption">Un espacio de conexión y propósito</p>
+          <h1 class="subtitle">Habitando lo liminal</h1>
+          <p class="sub-caption">Ese espacio en que ya no soy quien era, pero aún no soy quien seré.</p>
           <div class="divider-ornament">
             <span class="divider-line"></span>
             <span class="divider-diamond"></span>
@@ -447,7 +438,6 @@
       </div>
 
       <div id="success-msg">
-        <div id="logo-slot-success"></div>
         <h2>Respuesta registrada</h2>
         <div class="divider-ornament">
           <span class="divider-line"></span>
@@ -467,11 +457,12 @@
   </div>
 
   <footer>
-    Alquimia Mística <span>♦</span> 2026
+    <div id="logo-slot-footer"></div>
+    <div>Alquimia Mística <span>♦</span> 2026</div>
   </footer>
 
   <script>
-    // 0. ESCUDO SVG CON PIRÁMIDES CONTENIDAS DEBAJO DEL BORDE DEL CÍRCULO
+    // 0. ESCUDO SVG EDITORIAL COMO SELLO DISCRETO EN EL PIE DE PÁGINA
     function buildEmblemSVG(uid) {
       const clipId = `innerCircleClip_${uid}`;
       return `
@@ -482,11 +473,11 @@
           </clipPath>
         </defs>
 
-        <!-- Estandarte Izquierdo en Carmesí con Infinito -->
+        <!-- Estandarte Izquierdo en Carmesí Mate -->
         <path d="M84 87 L16 85 L29 114 L15 142 L84 140 Z" fill="#8E2430" stroke="#5E3F10" stroke-width="1.4" stroke-linejoin="round"/>
         <path d="M35 114 C35 107.5, 44.5 107.5, 49.5 114 C54.5 120.5, 64 120.5, 64 114 C64 107.5, 54.5 107.5, 49.5 114 C44.5 120.5, 35 120.5, 35 114 Z" stroke="#FDF8EC" stroke-width="2.2" stroke-linecap="round" fill="none"/>
 
-        <!-- Estandarte Derecho en Carmesí con Pluma y Estrellas -->
+        <!-- Estandarte Derecho en Carmesí Mate -->
         <path d="M216 87 L284 85 L271 114 L285 142 L216 140 Z" fill="#8E2430" stroke="#5E3F10" stroke-width="1.4" stroke-linejoin="round"/>
         <path d="M232 132 C237 116, 249 102, 265 95 C262 106, 256 116, 248 123 L244 121 L246 125 C242 128, 237 130, 232 132 Z" fill="#FDF8EC" stroke="#5E3F10" stroke-width="1" stroke-linejoin="round"/>
         <path d="M229 135 Q245 114 265 95" stroke="#5E3F10" stroke-width="1.3" stroke-linecap="round" fill="none"/>
@@ -494,7 +485,7 @@
         <path d="M266 114 L267 117 L270 118 L267 119 L266 122 L265 119 L262 118 L265 117 Z" fill="#FDF8EC"/>
         <circle cx="258" cy="128" r="1.4" fill="#FDF8EC"/>
 
-        <!-- Flechas Cruzadas con Plumas Carmesí y Dorado -->
+        <!-- Flechas Cruzadas -->
         <path d="M64 191 L231 34" stroke="#5E3F10" stroke-width="4.6" stroke-linecap="round"/>
         <path d="M64 191 L231 34" stroke="#E2C785" stroke-width="1.8" stroke-linecap="round"/>
         <path d="M239 27 L215 35 L222 42 L230 49 Z" fill="#B5893E" stroke="#5E3F10" stroke-width="1.2" stroke-linejoin="round"/>
@@ -507,22 +498,19 @@
         <path d="M235 190 L251 190 L242 178 L227 178 Z" fill="#8E2430" stroke="#5E3F10" stroke-width="1.1" stroke-linejoin="round"/>
         <path d="M235 190 L235 205 L223 195 L223 181 Z" fill="#B5893E" stroke="#5E3F10" stroke-width="1.1" stroke-linejoin="round"/>
 
-        <!-- Capas de Aros Superpuestos -->
+        <!-- Capas de Aros en Oro Champagne Satinado -->
         <path d="M150,37 C193,36 227,71 226,114 C227,157 192,191 149,190 C106,191 73,156 74,114 C73,71 107,36 150,37 Z" fill="#EADBB7" stroke="#5E3F10" stroke-width="1.5"/>
         <path d="M150,44 C189,43 220,74 219,114 C220,154 188,184 149,183 C110,184 79,153 80,114 C79,74 111,43 150,44 Z" fill="#DFC998" stroke="#5E3F10" stroke-width="1.3"/>
         <path d="M150,51 C185,50 212,78 211,114 C212,150 184,177 149,176 C113,177 87,149 88,114 C87,78 114,50 150,51 Z" fill="#FAF4E6"/>
 
         <!-- Contenido Interior Recortado por debajo del borde del círculo -->
         <g clip-path="url(#${clipId})">
-          <!-- Texto Interior en Carmesí Profundo -->
-          <text x="141" y="91" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-weight="600" font-size="20" fill="#8E2430" letter-spacing="0.3">Alquimia</text>
-          <text x="141" y="110" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-weight="600" font-size="20" fill="#8E2430" letter-spacing="0.3">Mistica</text>
+          <text x="140" y="92" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-weight="600" font-size="16" fill="#8E2430" letter-spacing="0.4">Alquimia</text>
+          <text x="140" y="109" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-weight="600" font-size="16" fill="#8E2430" letter-spacing="0.4">Mistica</text>
 
-          <!-- Destellos -->
           <path d="M113 114 L114.6 118.8 L119.4 120.4 L114.6 122 L113 126.8 L111.4 122 L106.6 120.4 L111.4 118.8 Z" fill="#6E4B14"/>
           <path d="M173 117 L174.2 120.5 L177.8 121.7 L174.2 122.9 L173 126.4 L171.8 122.9 L168.2 121.7 L171.8 120.5 Z" fill="#6E4B14"/>
 
-          <!-- Yin Yang -->
           <g transform="translate(188, 103) scale(0.84)">
             <circle cx="0" cy="0" r="14" fill="#FCF7EC" stroke="#5E3F10" stroke-width="1.7"/>
             <path d="M0,-14 A14,14 0 0,1 0,14 A7,7 0 0,1 0,0 A7,7 0 0,0 0,-14 Z" fill="#5E3F10"/>
@@ -530,20 +518,16 @@
             <circle cx="0" cy="7" r="2.2" fill="#FCF7EC"/>
           </g>
 
-          <!-- Pirámides / Montañas recortadas limpiamente dentro del círculo -->
-          <!-- Pirámide izquierda -->
           <path d="M78 175 L113 125 L146 175 Z" fill="#E8D6AF" stroke="#5E3F10" stroke-width="1.4" stroke-linejoin="round"/>
           <path d="M113 125 L122 175 L146 175 Z" fill="#8C6523" opacity="0.78"/>
           <line x1="106" y1="138" x2="93" y2="168" stroke="#5E3F10" stroke-width="0.85" opacity="0.75"/>
           <line x1="110" y1="143" x2="100" y2="171" stroke="#5E3F10" stroke-width="0.85" opacity="0.75"/>
 
-          <!-- Pirámide derecha -->
           <path d="M150 175 L183 122 L218 175 Z" fill="#E8D6AF" stroke="#5E3F10" stroke-width="1.4" stroke-linejoin="round"/>
           <path d="M183 122 L193 175 L218 175 Z" fill="#8C6523" opacity="0.78"/>
           <line x1="176" y1="137" x2="162" y2="169" stroke="#5E3F10" stroke-width="0.85" opacity="0.75"/>
           <line x1="180" y1="141" x2="169" y2="171" stroke="#5E3F10" stroke-width="0.85" opacity="0.75"/>
 
-          <!-- Pirámide central principal -->
           <path d="M106 180 L150 123 L194 180 Z" fill="#FAF3E3" stroke="#4D330B" stroke-width="1.6" stroke-linejoin="round"/>
           <path d="M150 123 L167 180 L194 180 Z" fill="#7D581D" opacity="0.85"/>
           <line x1="143" y1="137" x2="124" y2="176" stroke="#5E3F10" stroke-width="0.9" opacity="0.75"/>
@@ -551,13 +535,11 @@
           <line x1="149" y1="151" x2="140" y2="178" stroke="#5E3F10" stroke-width="0.9" opacity="0.75"/>
         </g>
 
-        <!-- Borde del círculo interior superpuesto por encima de la base de las pirámides -->
         <path d="M150,51 C185,50 212,78 211,114 C212,150 184,177 149,176 C113,177 87,149 88,114 C87,78 114,50 150,51 Z" fill="none" stroke="#5E3F10" stroke-width="1.8"/>
       </svg>
       `;
     }
-    document.getElementById('logo-slot-form').innerHTML = buildEmblemSVG('form');
-    document.getElementById('logo-slot-success').innerHTML = buildEmblemSVG('success');
+    document.getElementById('logo-slot-footer').innerHTML = buildEmblemSVG('footer');
 
     // 1. ENVÍO DE FORMULARIO A GOOGLE SHEETS
     const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxtgBlKkELPLmRuaVDLxyNQGJ9riKJ3JGjRhugzbuYCxm2R6Z5k3xthFHnd3ImDktJ91w/exec';
